@@ -1,4 +1,4 @@
-package dev.mzkhawar.groceryscoutbackend.controller;
+package dev.mzkhawar.groceryscoutbackend.unit.controller;
 
 import dev.mzkhawar.groceryscoutbackend.dto.ItemDto;
 import dev.mzkhawar.groceryscoutbackend.mapper.ItemMapper;

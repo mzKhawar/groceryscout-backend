@@ -1,4 +1,4 @@
-package dev.mzkhawar.groceryscoutbackend.integration;
+package dev.mzkhawar.groceryscoutbackend.integration.controller;
 
 import dev.mzkhawar.groceryscoutbackend.model.Item;
 import dev.mzkhawar.groceryscoutbackend.repository.ItemRepository;
@@ -13,12 +13,13 @@ import org.springframework.test.web.servlet.request.MockMvcRequestBuilders;
 
 import java.util.List;
 
-import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.*;
+import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.jsonPath;
+import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.status;
 
 @SpringBootTest
 @AutoConfigureMockMvc
 @ActiveProfiles("test")
-public class ItemControllerIntegrationTest {
+public class ItemControllerIT {
 
     @Autowired
     MockMvc mockMvc;
